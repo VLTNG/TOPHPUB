@@ -1,0 +1,19 @@
+# Секреты и локальные данные клиентов — никогда не коммитить
+*.keystore
+*.jks
+*.p12
+tophub_config.json
+tophub_chat.db
+deepseek_config.json
+deepseek_chat.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.pyc
+__pycache__/
+build/
+gen/
+local.properties
+.idea/
+.gradle/
